@@ -1,0 +1,8 @@
+{
+  "label": "Cursor Agents",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn to build agents for Cursor"
+  }
+}

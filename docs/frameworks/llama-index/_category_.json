@@ -1,0 +1,8 @@
+{
+  "label": "LlamaIndex",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Build tools with LlamaIndex"
+  }
+}
